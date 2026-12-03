@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">listacompra</string>
+    <string name="hint_nombre">Nombre del artículo</string>
+    <string name="hint_cantidad">Cantidad</string>
+    <string name="btn_anadir">Añadir</string>
+    <string name="btn_eliminar">Eliminar</string>
+    <string name="menu_anadir">Añadir artículo</string>
+    <string name="menu_eliminar">Eliminar artículo</string>
+    <string name="error_campos">Por favor, rellena el nombre y la cantidad</string>
+    <string name="msg_anadido">Artículo añadido</string>
+    <string name="msg_eliminado">Artículo eliminado</string>
+    <string name="cat_pan">Panadería</string>
+    <string name="cat_lacteos">Lácteos</string>
+    <string name="cat_fruta">Fruta</string>
+    <string name="cat_carne">Carne</string>
+</resources>

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Shopping List</string>
+    <string name="hint_nombre">Item name</string>
+    <string name="hint_cantidad">Quantity</string>
+    <string name="btn_anadir">Add</string>
+    <string name="btn_eliminar">Delete</string>
+    <string name="menu_anadir">Add item</string>
+    <string name="menu_eliminar">Delete item</string>
+    <string name="error_campos">Please fill in both name and quantity</string>
+    <string name="msg_anadido">Item added</string>
+    <string name="msg_eliminado">Item deleted</string>
+    <string name="cat_pan">Bakery</string>
+    <string name="cat_lacteos">Dairy</string>
+    <string name="cat_fruta">Fruit</string>
+    <string name="cat_carne">Meat</string>
+</resources>
